@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Parjanya 👋
 
-<!--
-**parj2215/parj2215** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Mechatronics Engineer currently pursuing my M.Sc.
+in Mechatronics, Robotics and Biomechanical Engineering
+at the Technical University of Munich (TUM).
 
-Here are some ideas to get you started:
+My interests include embedded systems, robotics,
+automation and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+- Programming: Python, C, C++
+- Embedded Systems: Microcontrollers, ADC, SPI
+- Robotics: ROS 2
+- Development: Git, Linux, Docker
+
+## Projects
+
+### Autonomous Mobile Robot
+ROS 2-based robotics project involving autonomous
+navigation, computer vision and robotic control.
+
+[View Repository](https://github.com/parj2215/HAW-AMRob-ente)
+
+### Personal Finances
+Python application for managing personal finances,
+tracking transactions and monitoring account balances.
+
+[View Repository](https://github.com/parj2215/PersonalFinances)
+
+## Connect
+
+- LinkedIn: [My Profile](YOUR_LINKEDIN_URL)
