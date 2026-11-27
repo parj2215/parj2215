@@ -28,6 +28,16 @@ tracking transactions and monitoring account balances.
 
 [View Repository](https://github.com/parj2215/PersonalFinances)
 
+## 🚀 Upcoming Projects
+
+I'm currently working on personal projects focused on ROS 2,
+robotics, and embedded systems.
+
+These projects will explore practical applications of
+robotics software, hardware integration, and automation.
+
+I plan to start publishing them here in 2027.
+
 ## Connect
 
 - LinkedIn: [My Profile](YOUR_LINKEDIN_URL)
